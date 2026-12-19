@@ -47,11 +47,11 @@ window.ANALYTICS = {
 };
 
 /**
- * 整库原图的网盘（可选）。留空字符串 = 不显示该入口。
- * 想换推广链接，直接改这里，不用动 app.js。
+ * 整库原图的下载入口。统一直达盘宝 PanBao 的对应资源页，
+ * 进入盘宝后可再选择夸克 / 迅雷 / 百度线路。
  */
 window.PAN_LINKS = {
-  face:    { xunlei: "https://pan.xunlei.com/s/VP6tg2ruaifqyrnzz5lzBdnKA1?pwd=ewt6" },
-  pose:    { baidu: "https://pan.baidu.com/s/1rY8E88d19xabnoBGhex4zg?pwd=vsf6" },
-  costume: { xunlei: "https://pan.xunlei.com/s/VP6tgFmWnWfCg0Xll2VhG9I5A1?pwd=4ch7" }
+  face:    { panbao: "https://panbao.party/r/1-499-ai-1007" },
+  pose:    { panbao: "https://panbao.party/r/ai-drawing-pose-library" },
+  costume: { panbao: "https://panbao.party/r/ai-drawing-costume-library" }
 };

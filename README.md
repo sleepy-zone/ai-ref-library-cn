@@ -59,19 +59,19 @@
 
 ## 原图下载
 
-注：仅用于本地预览高清图
+整库原图下载统一走盘宝 PanBao，进入页面后可选择夸克 / 迅雷 / 百度线路。
 
 **AI 作图脸库**
 
-[https://pan.xunlei.com/s/VP6tg2ruaifqyrnzz5lzBdnKA1?pwd=ewt6](https://pan.xunlei.com/s/VP6tg2ruaifqyrnzz5lzBdnKA1?pwd=ewt6)
+[https://panbao.party/r/1-499-ai-1007](https://panbao.party/r/1-499-ai-1007)
 
 **AI 服装库**
 
-[https://pan.xunlei.com/s/VP6tgFmWnWfCg0Xll2VhG9I5A1?pwd=4ch7](https://pan.xunlei.com/s/VP6tgFmWnWfCg0Xll2VhG9I5A1?pwd=4ch7)
+[https://panbao.party/r/ai-drawing-costume-library](https://panbao.party/r/ai-drawing-costume-library)
 
 **AI 作图姿势库**
 
-[https://pan.baidu.com/s/1rY8E88d19xabnoBGhex4zg?pwd=vsf6](https://pan.baidu.com/s/1rY8E88d19xabnoBGhex4zg?pwd=vsf6)
+[https://panbao.party/r/ai-drawing-pose-library](https://panbao.party/r/ai-drawing-pose-library)
 
 ## 埋点
 
